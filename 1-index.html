@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RailEasy Demo - Smart Train Ticket Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-banner">DEMO SYSTEM: sample trains, sample passengers, no real ticket or real payment. Not connected to IRCTC.</div>
+<header class="top">
+  <div class="brand"><span class="logo">&#128646;</span><div><b>RailEasy</b><small>Smart Ticket Booking (Demo)</small></div></div>
+  <nav>
+    <button id="navHistory" class="ghost">My Bookings</button>
+    <button id="themeBtn" class="ghost" title="Dark/Light">Theme</button>
+  </nav>
+</header>
+<main>
+  <ol class="steps" id="steps">
+    <li data-s="1">Journey</li><li data-s="2">Train</li><li data-s="3">Passengers</li><li data-s="4">Review</li><li data-s="5">Pay</li><li data-s="6">Ticket</li>
+  </ol>
+  <section id="view"></section>
+</main>
+<footer>RailEasy demo for presentation. All data stays in your browser.</footer>
+<script src="qrcode.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
